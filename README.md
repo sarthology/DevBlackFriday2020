@@ -49,6 +49,8 @@ Follow this [Post on Dev.to](https://dev.to/sarthology/the-black-friday-and-cybe
 2. **_Tower_**: All plans are 50% off 👉🏼 [Link 🎁](https://www.git-tower.com/pricing/mac)
 3. **_iStat_**: iStat Menus is 66% off for Black Friday and Cyber Monday! 👉🏼 [Link 🎁](https://bjango.com/mac/istatmenus/)
 
+4. **_SEOengine.ai_**: 35% OFF with code BLACKFRIDAY (Nov 17 - Dec 7) - 5 AI agents, AEO-optimization, and E-E-A-T compliance 👉🏼 [Link 🎁](https://seoengine.ai)
+
 ## HTML templates and themes
 
 1. **_Bootstrap Themes_**: Save up to 94% on Bootstrap themes, admin dashboard templates, and UI kits at Themesberg 👉🏼 [Link 🎁](https://themesberg.com/black-friday)
