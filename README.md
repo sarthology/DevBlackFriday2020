@@ -48,6 +48,7 @@ Follow this [Post on Dev.to](https://dev.to/sarthology/the-black-friday-and-cybe
 1. **_Git Kraken_**: Use promo code GKBF20 for $10 off 1 user Pro purchases or GKBF20TEAM for $100 off 10 user Pro purchase 👉🏼 [Link 🎁](https://www.gitkraken.com/pricing)
 2. **_Tower_**: All plans are 50% off 👉🏼 [Link 🎁](https://www.git-tower.com/pricing/mac)
 3. **_iStat_**: iStat Menus is 66% off for Black Friday and Cyber Monday! 👉🏼 [Link 🎁](https://bjango.com/mac/istatmenus/)
+4. **_Taskade_**: Taskade Genesis turns one prompt into a working app. Taskade EVE is the agent in the workspace. Code **CYBER** for 30% off the first invoice on yearly plans for new subscribers through December 31, 2026. Yearly plans qualify; Max monthly qualifies. Monthly Starter, Pro, and Business do not. Enterprise and one-time license do not. Type CYBER on the payment page. 👉🏼 [Link 🎁](https://www.taskade.com/pricing)
 
 ## HTML templates and themes
 
